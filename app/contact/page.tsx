@@ -21,7 +21,7 @@ export default function Contact() {
           {/* Info */}
           <div className="space-y-12">
             <div className="space-y-6">
-              <h1 className="text-5xl md:text-7xl font-serif tracking-tight text-primary">{t.contact.title}</h1>
+              <h1 className="text-4xl md:text-7xl font-serif tracking-tight text-primary">{t.contact.title}</h1>
               <p className="text-lg font-light text-muted-foreground leading-relaxed max-w-md">
                 {t.contact.subtitle}
               </p>

@@ -62,17 +62,20 @@ export default function Navbar() {
 
             {/* Mobile Menu Overlay */}
             <div className={cn(
-                "fixed inset-0 bg-background/98 backdrop-blur-xl z-40 flex flex-col items-center justify-center gap-8 transition-transform duration-500 md:hidden",
+                "fixed inset-x-0 bottom-0 top-10 bg-background z-[100] flex flex-col items-center justify-center gap-10 transition-transform duration-500 md:hidden border-t border-border/10",
                 menuOpen ? "translate-x-0" : "translate-x-full"
             )}>
-                <button className="absolute top-6 right-6 text-foreground" onClick={() => setMenuOpen(false)}>
+                <button
+                    className="absolute top-6 right-6 text-foreground p-2 hover:bg-accent/10 rounded-full transition-colors"
+                    onClick={() => setMenuOpen(false)}
+                >
                     <X size={32} strokeWidth={1} />
                 </button>
                 {(['oeuvres', 'about', 'contact'] as const).map((key) => (
                     <Link
                         key={key}
                         href={key === 'oeuvres' ? '/oeuvres' : `/${key}`}
-                        className="text-2xl font-serif text-foreground hover:text-accent transition-colors"
+                        className="text-4xl font-serif text-foreground hover:text-accent transition-colors tracking-tight"
                         onClick={() => setMenuOpen(false)}
                     >
                         {t.nav[key]}

@@ -15,7 +15,7 @@ export default function About() {
         <div className="max-w-4xl mx-auto space-y-24">
           {/* Header */}
           <div className="text-center space-y-8 animate-in fade-in slide-in-from-bottom-8 duration-700">
-            <h1 className="text-5xl md:text-7xl font-serif tracking-tight text-primary">{t.about.title}</h1>
+            <h1 className="text-4xl md:text-7xl font-serif tracking-tight text-primary">{t.about.title}</h1>
             <p className="text-lg md:text-xl font-light text-muted-foreground leading-relaxed max-w-2xl mx-auto">
               {t.about.subtitle}
             </p>

@@ -35,7 +35,7 @@ export default function OeuvresList({ oeuvres }: { oeuvres: any[] }) {
         <>
             <div className="flex flex-col md:flex-row md:items-end justify-between mb-20 gap-6">
                 <div>
-                    <h1 className="text-5xl md:text-7xl font-serif text-primary tracking-tight mb-4">Collection</h1>
+                    <h1 className="text-4xl md:text-7xl font-serif text-primary tracking-tight mb-4">Collection</h1>
                     <p className="text-base font-light text-muted-foreground max-w-xl leading-relaxed">
                         Explore our catalogue of contemporary works. Each piece tells a story of vision, craft, and emotion.
                     </p>
@@ -47,7 +47,7 @@ export default function OeuvresList({ oeuvres }: { oeuvres: any[] }) {
 
             {/* Gallery Grid - 3 Columns for elegance */}
             <section className="min-h-[50vh]">
-                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-16 mb-24">
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-10 md:gap-y-16 mb-24">
                     {currentWorks.map((artwork: any) => (
                         <Link href={`/oeuvres/${artwork._id}`} key={artwork._id} className="group block h-full flex flex-col">
                             <div className="aspect-[4/5] bg-secondary/20 mb-6 relative overflow-hidden">
@@ -97,8 +97,8 @@ export default function OeuvresList({ oeuvres }: { oeuvres: any[] }) {
                                         window.scrollTo({ top: 0, behavior: 'smooth' });
                                     }}
                                     className={`transition-all duration-300 rounded-full ${idx === currentPage
-                                            ? 'w-2 h-2 bg-primary'
-                                            : 'w-2 h-2 bg-border hover:bg-muted-foreground'
+                                        ? 'w-2 h-2 bg-primary'
+                                        : 'w-2 h-2 bg-border hover:bg-muted-foreground'
                                         }`}
                                 />
                             ))}

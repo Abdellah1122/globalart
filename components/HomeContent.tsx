@@ -28,10 +28,10 @@ export default function HomeContent({ featuredOeuvres }: Props) {
 
                 <div className="relative z-10 text-center space-y-8 animate-in fade-in slide-in-from-bottom-8 duration-1000 w-full max-w-7xl">
                     <p className="text-xs font-bold tracking-[0.3em] uppercase text-white/80">{t.home.est}</p>
-                    <h1 className="text-6xl md:text-8xl lg:text-9xl font-serif tracking-tight text-white leading-none drop-shadow-lg">
+                    <h1 className="text-4xl md:text-7xl lg:text-9xl font-serif tracking-tight text-white leading-none drop-shadow-lg">
                         {t.home.title_1} <br /> <span className="italic font-light">{t.home.title_2}</span>
                     </h1>
-                    <p className="text-lg md:text-xl font-light text-white/90 max-w-lg mx-auto leading-relaxed drop-shadow-md">
+                    <p className="text-base md:text-xl font-light text-white/90 max-w-lg mx-auto leading-relaxed drop-shadow-md">
                         {t.home.subtitle}
                     </p>
                     <div className="pt-8 pb-12">
